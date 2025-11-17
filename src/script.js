@@ -14,6 +14,7 @@ function custoGarrafa(precoVinho, volumeCilindro){
 function custoBarril(volumeBarril){
     return volumeBarril * 20000
 }
+console.log('adasdasadsdasa')
 
 export function principal(){
     let res = document.getElementById('res')
@@ -22,13 +23,21 @@ export function principal(){
     let diametroMenor = Number(document.getElementById('diametroMenor').value)
     let diametroMaior = Number(document.getElementById('diametroMaior').value)
     let alturaBarril = Number(document.getElementById('alturaBarril').value)
+    let btn = document.getElementById('btn')
+    let input = document.querySelectorAll('input')
     const precoVinho = 0.02
-    let volumeCilindro = volCil(raio, alturaCil)
-    let volumeBarril = volBarril(diametroMenor, diametroMaior,alturaBarril)
-    let precoGarrafa = custoGarrafa(precoVinho, volumeCilindro)
-    let precoBarril = custoBarril(volumeBarril)
-
     res.innerHTML = ''
-    res.innerHTML += `O valor da Garrafa é de: ${precoGarrafa.toFixed(2)}R$ <br>`
-    res.innerHTML += `O valor da Barril é de: ${precoBarril.toFixed(2)}R$ <br>`
+    
+    if(input.value == null){
+        res.innerHTML += `Você deve digitar em todos os campos!` 
+    }else{
+        let volumeCilindro = volCil(raio, alturaCil)
+        let volumeBarril = volBarril(diametroMenor, diametroMaior,alturaBarril)
+        let precoGarrafa = custoGarrafa(precoVinho, volumeCilindro)
+        let precoBarril = custoBarril(volumeBarril)
+    
+        res.innerHTML += `O valor da Garrafa é de: ${precoGarrafa.toFixed(2)}R$ <br>`
+        res.innerHTML += `O valor da Barril é de: ${precoBarril.toFixed(2)}R$ <br>`
+    }
+
 }

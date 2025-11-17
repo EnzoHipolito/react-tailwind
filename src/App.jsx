@@ -5,7 +5,7 @@ import Footer from './components/Footer.jsx'
 function App() {
   return (
     <div>
-      <div className='bg-gray-100 p-10 m-auto mt-10 max-w-3xl rounded-4xl border'>
+      <div className='bg-gray-100 p-10 m-auto mt-10 max-w-3xl rounded-4xl shadow-[0_0_5px_1px_#999999]'>
       <div id='Calculos' className='flex justify-center gap-32'>
         <div id='Garrafa' className='text-center'>
         <strong><h1 className='text-3xl text-center'>Garrafa</h1></strong><br />
@@ -25,7 +25,7 @@ function App() {
         </div>
       </div>
         <div className='text-center'>
-          <button onClick={principal} className="border w-[100px] h-10 rounded-2xl duration-300 cursor-pointer bg-[#f3f7fe] text-[#3b82f6] hover:bg-[#3b82f6] hover:text-white hover:shadow-[0_0_0_5px_#3b83f65f]">Calcular</button>
+          <button onClick={principal} id='btn' className="border w-[100px] h-10 rounded-2xl duration-300 cursor-pointer bg-[#f3f7fe] text-[#3b82f6] hover:bg-[#3b82f6] hover:text-white hover:shadow-[0_0_0_5px_#3b83f65f]">Calcular</button>
           <div id="res" className='h-20 mt-5 rounded-[10px] bg-gray-900 text-white text-left flex justify-center items-center'></div>
         </div>
       </div>
